@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holiday Programme Poster</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Open+Sans:wght@400;600;700&display=swap');
+    
+    body {
+        margin: 0;
+        padding: 20px;
+        background: #e70808;
+        font-family: 'Open Sans', sans-serif;
+    }
+    
+    .poster {
+        width: 600px;
+        height: 848px;
+        background: linear-gradient(135deg, #db50503f 0%, #C41E3A 50%, #DC143C 100%);
+        margin: 0 auto;
+        position: relative;
+        overflow: hidden;
+        color: rgb(241, 238, 238);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    
+    .poster::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+        background-size: 20px 20px;
+        opacity: 0.3;
+    }
+    
+    .content {
+        position: relative;
+        z-index: 2;
+        padding: 40px 30px;
+        height: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .title {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 58px;
+        font-weight: 900;
+        color: #e9d65c;
+        text-align: center;
+        line-height: 1.1;
+        margin: 10px 0 20px 0;
+        text-shadow: 2px 2px 4px rgba(29, 28, 28, 0.5);
+    }
+    
+    .date-banner {
+        background: #FFD700;
+        color: #000000de;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 800;
+        font-size: 26px;
+        text-align: center;
+        padding: 12px 20px;
+        margin: 0 auto 15px auto;
+        border-radius: 8px;
+        width: fit-content;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+    }
+    
+    .subtitle {
+        color: #FFD700;
+        font-size: 22px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    
+    .venue {
+        text-align: center;
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 30px;
+        line-height: 1.4;
+    }
+    
+    .venue span {
+        color: #FFD700;
+        font-weight: 700;
+    }
+    
+    .subjects {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 40px;
+    }
+    
+    .level {
+        flex: 1;
+    }
+    
+    .level h3 {
+        font-family: 'Montserrat', sans-serif;
+        color: #FFD700;
+        font-size: 24px;
+        font-weight: 800;
+        margin: 0 0 10px 0;
+    }
+    
+    .level p {
+        font-size: 18px;
+        line-height: 1.6;
+        margin: 0;
+        font-weight: 600;
+    }
+    
+    .contact-section {
+        margin-top: auto;
+    }
+    
+    .contact-title {
+        font-family: 'Montserrat', sans-serif;
+        color: #a00404;
+        font-size: 32px;
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+    
+    .contact-bar {
+        background: #110f0f;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        flex-wrap: wrap;
+        font-size: 16px;
+        font-weight: 600;
+    }
+    
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .footer {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        background: #e40c0c;
+        padding: 10px 20px;
+        clip-path: polygon(20% 0%, 100% 0%, 100% 100%, 0% 100%);
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 14px;
+        text-align: right;
+    }
+    
+    .logo {
+        font-size: 18px;
+        font-weight: 900;
+    }
+</style>
+</head>
+<body>
+    <div class="poster">
+        <div class="content">
+            <h1 class="title">Holiday<br>Programme</h1>
+            
+            <!-- UPDATED DATE HERE -->
+            <div class="date-banner">11th May - 22nd May 2026</div>
+            
+            <div class="subtitle">For both Physical & Online lessons</div>
+            
+            <div class="venue">
+                <span>Venue:</span> Mary Hill Way Grammar School - Along Kamuli - Kireka Road
+            </div>
+            
+            <div class="subjects">
+                <div class="level">
+                    <h3>O' level:</h3>
+                    <p>Physics, Chemistry<br>Mathematics, & Biology</p>
+                </div>
+                <div class="level">
+                    <h3>A' level:</h3>
+                    <p>Physics, Chemistry<br>Biology, Economics<br>& Mathematics</p>
+                </div>
+            </div>
+            
+            <div class="contact-section">
+                <div class="contact-title">Contact Us</div>
+                <div class="contact-bar">
+                    <div class="contact-item">📧 gmieducationservices@gmail.com</div>
+                    <!-- UPDATED CONTACT HERE -->
+                    <div class="contact-item">📞 0787 790547 / 0782 559 065 / 0704858681</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="logo">GMI</div>
+            Education Services Ltd
+        </div>
+    </div>
+</body>
+</html>
